@@ -1,0 +1,103 @@
+[
+  {
+    "income": 50000,
+    "spending": 30000,
+    "credit_score": 720
+  },
+  {
+    "income": 60000,
+    "spending": 35000,
+    "credit_score": 750
+  },
+  {
+    "income": 45000,
+    "spending": 28000,
+    "credit_score": 680
+  },
+  {
+    "income": 80000,
+    "spending": 50000,
+    "credit_score": 780
+  },
+  {
+    "income": 35000,
+    "spending": 25000,
+    "credit_score": 650
+  },
+  {
+    "income": 70000,
+    "spending": 42000,
+    "credit_score": 740
+  },
+  {
+    "income": 55000,
+    "spending": 32000,
+    "credit_score": 710
+  },
+  {
+    "income": 40000,
+    "spending": 26000,
+    "credit_score": 670
+  },
+  {
+    "income": 90000,
+    "spending": 55000,
+    "credit_score": 800
+  },
+  {
+    "income": 30000,
+    "spending": 22000,
+    "credit_score": 600
+  },
+  {
+    "income": 65000,
+    "spending": 38000,
+    "credit_score": 730
+  },
+  {
+    "income": 48000,
+    "spending": 29000,
+    "credit_score": 690
+  },
+  {
+    "income": 75000,
+    "spending": 45000,
+    "credit_score": 760
+  },
+  {
+    "income": 42000,
+    "spending": 27000,
+    "credit_score": 660
+  },
+  {
+    "income": 85000,
+    "spending": 52000,
+    "credit_score": 790
+  },
+  {
+    "income": 38000,
+    "spending": 24000,
+    "credit_score": 640
+  },
+  {
+    "income": 72000,
+    "spending": 43000,
+    "credit_score": 750
+  },
+  {
+    "income": 52000,
+    "spending": 31000,
+    "credit_score": 700
+  },
+  {
+    "income": 68000,
+    "spending": 40000,
+    "credit_score": 740
+  },
+  {
+    "income": 44000,
+    "spending": 28000,
+    "credit_score": 680
+  }
+]
+

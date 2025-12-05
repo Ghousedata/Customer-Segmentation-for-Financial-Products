@@ -1,0 +1,79 @@
+================================================================================
+                    SAMPLE DATA QUICK REFERENCE
+================================================================================
+
+ROOT DIRECTORY FILES:
+---------------------
+
+1. sample_data.csv (20 customers)
+   - Mixed segments
+   - Quick testing
+   - Format: CSV
+
+2. sample_data.json (20 customers)
+   - Same as sample_data.csv
+   - API testing
+   - Format: JSON
+
+3. sample_data_comprehensive.csv (50 customers)
+   - All segments represented
+   - Comprehensive testing
+   - Format: CSV
+
+4. sample_data_comprehensive.json (50 customers)
+   - Same as comprehensive CSV
+   - Large API testing
+   - Format: JSON
+
+TEST_DATA DIRECTORY:
+--------------------
+
+SMALL DATASETS:
+- test_customers_small.csv (5 customers) - Quick tests
+
+MEDIUM DATASETS:
+- test_customers_medium.csv (20 customers) - Standard testing
+- test_customers.json (10 customers) - JSON format
+
+LARGE DATASETS:
+- test_customers_large.csv (70 customers) - Performance testing
+
+SEGMENT-SPECIFIC:
+- test_premium_customers.csv (10) - High income, high credit
+- test_standard_customers.csv (10) - Medium income, good credit
+- test_basic_customers.csv (10) - Lower income, fair credit
+- test_risky_customers.csv (10) - Lower income, lower credit
+
+MIXED:
+- test_mixed_segments.json (8) - All segments with labels
+
+================================================================================
+QUICK USAGE:
+================================================================================
+
+WEB INTERFACE:
+1. Open http://127.0.0.1:8080
+2. Click "Upload CSV/JSON"
+3. Select any file above
+4. Click "Perform Segmentation"
+
+API:
+curl -X POST http://127.0.0.1:8080/api/segment \
+  -H "Content-Type: application/json" \
+  -d @sample_data.json
+
+GENERATE SAMPLE:
+curl http://127.0.0.1:8080/api/generate-sample?n_samples=50
+
+================================================================================
+RECOMMENDED FOR:
+================================================================================
+
+Quick Start:        sample_data.csv
+Standard Testing:    sample_data.csv or test_customers_medium.csv
+API Testing:        sample_data.json
+Comprehensive:      sample_data_comprehensive.csv
+Segment Validation: test_premium_customers.csv, etc.
+
+================================================================================
+

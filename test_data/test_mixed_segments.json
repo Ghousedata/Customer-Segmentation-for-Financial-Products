@@ -1,0 +1,51 @@
+[
+  {
+    "income": 100000,
+    "spending": 60000,
+    "credit_score": 800,
+    "expected_segment": "premium"
+  },
+  {
+    "income": 95000,
+    "spending": 55000,
+    "credit_score": 790,
+    "expected_segment": "premium"
+  },
+  {
+    "income": 60000,
+    "spending": 35000,
+    "credit_score": 720,
+    "expected_segment": "standard"
+  },
+  {
+    "income": 55000,
+    "spending": 32000,
+    "credit_score": 710,
+    "expected_segment": "standard"
+  },
+  {
+    "income": 40000,
+    "spending": 25000,
+    "credit_score": 650,
+    "expected_segment": "basic"
+  },
+  {
+    "income": 38000,
+    "spending": 24000,
+    "credit_score": 640,
+    "expected_segment": "basic"
+  },
+  {
+    "income": 30000,
+    "spending": 25000,
+    "credit_score": 580,
+    "expected_segment": "risky"
+  },
+  {
+    "income": 35000,
+    "spending": 30000,
+    "credit_score": 600,
+    "expected_segment": "risky"
+  }
+]
+
